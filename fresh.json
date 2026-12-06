@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-05T08:01:50.965685+00:00",
+  "updated": "2026-12-06T07:47:57.265241+00:00",
   "items": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "date": "2026-12-06",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -58,12 +64,6 @@
     {
       "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
       "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "date": "2026-12-03",
-      "source": "NASA"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
       "date": "2026-12-03",
       "source": "NASA"
     },
