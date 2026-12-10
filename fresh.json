@@ -1,65 +1,77 @@
 {
-  "updated": "2026-12-09T11:41:16.675257+00:00",
+  "updated": "2026-12-10T14:35:56.503130+00:00",
   "items": [
     {
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "date": "2026-12-10",
+      "source": "NASA"
+    },
+    {
+      "title": "A Wet Turnaround for the Four Corners",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "date": "2026-12-10",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
       "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
       "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
       "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "date": "2026-12-08",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "December 2026 Satellite Puzzler",
-      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "date": "2026-12-08",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "date": "2026-12-08",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "date": "2026-12-08",
+      "title": "A Colorful View from the International Space Station",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "date": "2026-12-08",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+      "date": "2026-12-09",
       "source": "NASA"
     },
     {
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "date": "2026-12-08",
-      "source": "NASA"
+      "title": "A Colorful View from the International Space Station",
+      "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+      "date": "2026-12-09",
+      "source": "NASA Image of the Day"
     },
     {
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-      "date": "2026-12-08",
-      "source": "NASA"
+      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+      "url": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+      "date": "2026-12-09",
+      "source": "NASA Image of the Day"
     },
     {
       "title": "Helping Students Investigate Data and Democracy with Hollerith’s Punch Cards and Census Visualizations",
@@ -176,12 +188,6 @@
       "source": "NASA Image of the Day"
     },
     {
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
-      "date": "2026-11-24",
-      "source": "NASA Image of the Day"
-    },
-    {
       "title": "“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian",
       "url": "https://blogs.loc.gov/thesignal/2026/11/barak-stussman/",
       "date": "2026-11-24",
@@ -204,12 +210,6 @@
       "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
       "date": "2026-11-24",
       "source": "Smithsonian History"
-    },
-    {
-      "title": "Studying Cancer Cells in Microgravity",
-      "url": "https://www.nasa.gov/image-detail/jsc2026e426880/",
-      "date": "2026-11-23",
-      "source": "NASA Image of the Day"
     },
     {
       "title": "Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War",
