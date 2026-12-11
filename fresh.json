@@ -1,65 +1,89 @@
 {
-  "updated": "2026-12-10T14:35:56.503130+00:00",
+  "updated": "2026-12-11T15:23:28.628544+00:00",
   "items": [
     {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "title": "Forces on a Rocket",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-rocket/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Weight",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-weight/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Aerodynamics",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Modeler Interactive Simulator",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-modeler-interactive-simulator/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Basic Rocket Motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-rocket-motion/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Translations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-translations/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Free Falling Objects",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-falling-objects/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Effects of Weathercocking",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-weathercocking/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Rotations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-rotations/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Roll Motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/roll-motion/",
+      "date": "2026-12-11",
+      "source": "NASA"
+    },
+    {
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
       "date": "2026-12-10",
-      "source": "NASA"
+      "source": "NASA Image of the Day"
     },
     {
-      "title": "A Wet Turnaround for the Four Corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "title": "Now Available on loc.gov: By the People Comprehensive Transcription Data Package",
+      "url": "https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/",
       "date": "2026-12-10",
-      "source": "NASA"
+      "source": "Library of Congress"
     },
     {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "date": "2026-12-09",
-      "source": "NASA"
+      "title": "Economics and Primary Sources: Using a New Deal Era Newspaper Advertisement to Examine the Factors of Production",
+      "url": "https://blogs.loc.gov/teachers/2026/12/economics-and-primary-sources-using-a-new-deal-era-newspaper-advertisement-to-examine-the-factors-of-production/",
+      "date": "2026-12-10",
+      "source": "Library of Congress History"
     },
     {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "date": "2026-12-09",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "date": "2026-12-09",
-      "source": "NASA"
+      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+      "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+      "date": "2026-12-10",
+      "source": "Smithsonian Science"
     },
     {
       "title": "A Colorful View from the International Space Station",
@@ -182,12 +206,6 @@
       "source": "Library of Congress"
     },
     {
-      "title": "Eye of the Sahara",
-      "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
-      "date": "2026-11-25",
-      "source": "NASA Image of the Day"
-    },
-    {
       "title": "“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian",
       "url": "https://blogs.loc.gov/thesignal/2026/11/barak-stussman/",
       "date": "2026-11-24",
@@ -282,24 +300,6 @@
       "url": "https://blogs.loc.gov/teachers/2026/11/extending-the-newspaper-journalism-primary-source-set-with-additional-resources/",
       "date": "2026-11-12",
       "source": "Library of Congress History"
-    },
-    {
-      "title": "Scrap Metal and Student Mobilization During World War II",
-      "url": "https://blogs.loc.gov/teachers/2026/11/scrap-metal-and-student-mobilization-during-world-war-ii/",
-      "date": "2026-11-10",
-      "source": "Library of Congress History"
-    },
-    {
-      "title": "From the Stacks to Your Screen: Digitizing Primary Sources",
-      "url": "https://blogs.loc.gov/teachers/2026/11/from-the-stacks-to-your-screen-digitizing-primary-sources/",
-      "date": "2026-11-06",
-      "source": "Library of Congress History"
-    },
-    {
-      "title": "Fossil Footprints in Brazil Hint at a Cougar-Size Mammal That Walked Among Dinosaurs. It's Another Sign That Some Early Beasts Grew to Impressive Sizes After All",
-      "url": "https://www.smithsonianmag.com/science-nature/fossil-footprints-in-brazil-hint-at-a-cougar-size-mammal-that-walked-among-dinosaurs-its-another-sign-that-some-early-beasts-grew-to-impressive-sizes-after-all-180989815/",
-      "date": "2026-11-06",
-      "source": "Smithsonian Science"
     }
   ]
 }
