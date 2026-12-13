@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-12T14:55:28.993763+00:00",
+  "updated": "2026-12-13T13:36:15.938476+00:00",
   "items": [
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "date": "2026-12-13",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
@@ -52,12 +58,6 @@
     {
       "title": "Airplane Parts and Function",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "date": "2026-12-11",
-      "source": "NASA"
-    },
-    {
-      "title": "Fuselage",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
       "date": "2026-12-11",
       "source": "NASA"
     },
