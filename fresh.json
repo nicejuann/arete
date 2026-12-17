@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-16T11:48:07.356316+00:00",
+  "updated": "2026-12-17T06:06:13.613636+00:00",
   "items": [
+    {
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "date": "2026-12-16",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
@@ -20,40 +62,10 @@
       "source": "NASA"
     },
     {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "date": "2026-12-15",
-      "source": "NASA"
-    },
-    {
-      "title": "Great Egret at NASA Kennedy",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "date": "2026-12-15",
-      "source": "NASA"
-    },
-    {
-      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-      "date": "2026-12-15",
-      "source": "NASA"
-    },
-    {
-      "title": "Hubble Reveals the Darker Side of Star Formation",
-      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-      "date": "2026-12-15",
-      "source": "NASA"
-    },
-    {
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-      "date": "2026-12-15",
-      "source": "NASA"
-    },
-    {
-      "title": "Many Shades of Lake Magadi",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "date": "2026-12-15",
-      "source": "NASA"
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+      "date": "2026-12-16",
+      "source": "NASA Image of the Day"
     },
     {
       "title": "Great Egret at NASA Kennedy",
@@ -84,12 +96,6 @@
       "url": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
       "date": "2026-12-15",
       "source": "Smithsonian History"
-    },
-    {
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "date": "2026-12-14",
-      "source": "NASA"
     },
     {
       "title": "Cyclones Spinning in Opposite Directions",
@@ -186,12 +192,6 @@
       "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
       "date": "2026-12-03",
       "source": "Smithsonian History"
-    },
-    {
-      "title": "Approach Above Africa",
-      "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
-      "date": "2026-12-02",
-      "source": "NASA Image of the Day"
     },
     {
       "title": "Self-Paced Professional Development Module on Finding Primary Sources Now Available",
