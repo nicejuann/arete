@@ -1,41 +1,83 @@
 {
-  "updated": "2026-12-18T05:37:11.175149+00:00",
+  "updated": "2026-12-19T05:27:23.686551+00:00",
   "items": [
     {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "date": "2026-12-17",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "date": "2026-12-19",
       "source": "NASA"
     },
     {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "date": "2026-12-17",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "date": "2026-12-18",
       "source": "NASA"
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "date": "2026-12-17",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "date": "2026-12-18",
       "source": "NASA"
     },
     {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "date": "2026-12-17",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "date": "2026-12-18",
       "source": "NASA"
     },
     {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "date": "2026-12-17",
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "date": "2026-12-18",
       "source": "NASA"
     },
     {
-      "title": "Terra’s Parting Shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "date": "2026-12-17",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "date": "2026-12-18",
       "source": "NASA"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "date": "2026-12-18",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "date": "2026-12-18",
+      "source": "NASA"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "date": "2026-12-18",
+      "source": "NASA"
+    },
+    {
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "date": "2026-12-18",
+      "source": "NASA"
+    },
+    {
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+      "date": "2026-12-18",
+      "source": "NASA Image of the Day"
+    },
+    {
+      "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
+      "url": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
+      "date": "2026-12-18",
+      "source": "Smithsonian Science"
+    },
+    {
+      "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
+      "url": "https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/",
+      "date": "2026-12-18",
+      "source": "Smithsonian Science"
     },
     {
       "title": "Northern Coalsack Nebula",
@@ -54,30 +96,6 @@
       "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/",
       "date": "2026-12-17",
       "source": "Smithsonian History"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "date": "2026-12-16",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "date": "2026-12-16",
-      "source": "NASA"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "date": "2026-12-16",
-      "source": "NASA"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "date": "2026-12-16",
-      "source": "NASA"
     },
     {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -188,12 +206,6 @@
       "source": "Smithsonian History"
     },
     {
-      "title": "Artemis III Crew Inspects Orion",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
-      "date": "2026-12-04",
-      "source": "NASA Image of the Day"
-    },
-    {
       "title": "Join Us in Chicago for NCSS",
       "url": "https://blogs.loc.gov/teachers/2026/12/join-us-in-chicago-for-ncss/",
       "date": "2026-12-03",
@@ -288,18 +300,6 @@
       "url": "https://blogs.loc.gov/teachers/2026/11/resources-from-the-library-of-congress-for-teaching-english-and-language-arts-4/",
       "date": "2026-11-19",
       "source": "Library of Congress History"
-    },
-    {
-      "title": "As Scandinavian Countries Slowly Converted to Christianity, Crusades Often Took on the Form of Viking Raids",
-      "url": "https://www.smithsonianmag.com/history/scandinavian-countries-slowly-converted-christianity-crusades-took-form-viking-raids-180989836/",
-      "date": "2026-11-19",
-      "source": "Smithsonian History"
-    },
-    {
-      "title": "A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley",
-      "url": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/",
-      "date": "2026-11-18",
-      "source": "Smithsonian History"
     }
   ]
 }
