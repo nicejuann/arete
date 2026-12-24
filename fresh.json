@@ -1,11 +1,59 @@
 {
-  "updated": "2026-12-23T06:15:02.124614+00:00",
+  "updated": "2026-12-24T06:22:46.338599+00:00",
   "items": [
+    {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "date": "2026-12-24",
+      "source": "NASA"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "date": "2026-12-23",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "date": "2026-12-23",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "date": "2026-12-23",
+      "source": "NASA"
+    },
+    {
+      "title": "Christmas in Low Earth Orbit",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "date": "2026-12-23",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
       "date": "2026-12-23",
       "source": "NASA"
+    },
+    {
+      "title": "Christmas in Low Earth Orbit",
+      "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+      "date": "2026-12-23",
+      "source": "NASA Image of the Day"
+    },
+    {
+      "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
+      "url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+      "date": "2026-12-23",
+      "source": "Smithsonian History"
+    },
+    {
+      "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
+      "url": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+      "date": "2026-12-23",
+      "source": "Smithsonian History"
     },
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -32,12 +80,6 @@
       "source": "NASA"
     },
     {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "date": "2026-12-22",
-      "source": "NASA"
-    },
-    {
       "title": "Space Out in the Large Magellanic Cloud",
       "url": "https://www.nasa.gov/image-detail/lmc-bar/",
       "date": "2026-12-22",
@@ -54,30 +96,6 @@
       "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
       "date": "2026-12-22",
       "source": "Smithsonian Science"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "date": "2026-12-21",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "date": "2026-12-21",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "date": "2026-12-21",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "date": "2026-12-21",
-      "source": "NASA"
     },
     {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -206,12 +224,6 @@
       "source": "Smithsonian Science"
     },
     {
-      "title": "A Colorful View from the International Space Station",
-      "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-      "date": "2026-12-09",
-      "source": "NASA Image of the Day"
-    },
-    {
       "title": "Helping Students Investigate Data and Democracy with Hollerith’s Punch Cards and Census Visualizations",
       "url": "https://blogs.loc.gov/teachers/2026/12/helping-students-investigate-data-and-democracy-with-holleriths-punch-cards-and-census-visualizations/",
       "date": "2026-12-08",
@@ -288,18 +300,6 @@
       "url": "https://blogs.loc.gov/teachers/2026/11/biomimicry-engineering-designs-inspired-by-nature/",
       "date": "2026-11-24",
       "source": "Library of Congress History"
-    },
-    {
-      "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-      "url": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
-      "date": "2026-11-24",
-      "source": "Smithsonian Science"
-    },
-    {
-      "title": "The Ten Best History Books of 2026",
-      "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
-      "date": "2026-11-24",
-      "source": "Smithsonian History"
     }
   ]
 }
