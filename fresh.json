@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-25T06:25:21.652784+00:00",
+  "updated": "2026-12-26T06:12:25.265438+00:00",
   "items": [
+    {
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "date": "2026-12-26",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
@@ -70,12 +76,6 @@
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "date": "2026-12-22",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
       "date": "2026-12-22",
       "source": "NASA"
     },
