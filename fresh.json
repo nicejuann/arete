@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-28T06:56:02.452411+00:00",
+  "updated": "2026-12-29T07:23:33.779146+00:00",
   "items": [
+    {
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "date": "2026-12-29",
+      "source": "NASA"
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "date": "2026-12-29",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "date": "2026-12-28",
+      "source": "NASA"
+    },
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "date": "2026-12-28",
+      "source": "NASA"
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "date": "2026-12-28",
+      "source": "NASA"
+    },
     {
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
@@ -12,6 +42,18 @@
       "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
       "date": "2026-12-28",
       "source": "NASA"
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+      "date": "2026-12-28",
+      "source": "NASA Image of the Day"
+    },
+    {
+      "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+      "url": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+      "date": "2026-12-28",
+      "source": "Smithsonian History"
     },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -29,36 +71,6 @@
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
       "date": "2026-12-25",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "date": "2026-12-24",
-      "source": "NASA"
-    },
-    {
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "date": "2026-12-24",
-      "source": "NASA"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "date": "2026-12-23",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "date": "2026-12-23",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "date": "2026-12-23",
       "source": "NASA"
     },
     {
@@ -200,12 +212,6 @@
       "source": "NASA Image of the Day"
     },
     {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-      "date": "2026-12-10",
-      "source": "NASA Image of the Day"
-    },
-    {
       "title": "Now Available on loc.gov: By the People Comprehensive Transcription Data Package",
       "url": "https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/",
       "date": "2026-12-10",
@@ -294,12 +300,6 @@
       "url": "https://blogs.loc.gov/thesignal/2026/11/barak-stussman/",
       "date": "2026-11-24",
       "source": "Library of Congress"
-    },
-    {
-      "title": "Biomimicry: Engineering Designs Inspired by Nature",
-      "url": "https://blogs.loc.gov/teachers/2026/11/biomimicry-engineering-designs-inspired-by-nature/",
-      "date": "2026-11-24",
-      "source": "Library of Congress History"
     }
   ]
 }
