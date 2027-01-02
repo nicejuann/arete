@@ -1,6 +1,12 @@
 {
-  "updated": "2027-01-01T07:13:57.266677+00:00",
+  "updated": "2027-01-02T06:45:03.109708+00:00",
   "items": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "date": "2027-01-02",
+      "source": "NASA"
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -18,6 +24,12 @@
       "url": "https://www.nasa.gov/news-release/nasa/",
       "date": "2027-01-01",
       "source": "NASA"
+    },
+    {
+      "title": "New Online at the Library of Congress: 2026 Wrap-Up!",
+      "url": "https://blogs.loc.gov/thesignal/2027/01/new-loc-2026-wrap/",
+      "date": "2027-01-01",
+      "source": "Library of Congress"
     },
     {
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
@@ -64,12 +76,6 @@
     {
       "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "date": "2026-12-30",
-      "source": "NASA"
-    },
-    {
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
       "date": "2026-12-30",
       "source": "NASA"
     },
@@ -294,12 +300,6 @@
       "url": "https://blogs.loc.gov/teachers/2026/12/apply-by-january-25-free-teaching-with-primary-sources-workshops-at-the-library-of-congress/",
       "date": "2026-12-01",
       "source": "Library of Congress History"
-    },
-    {
-      "title": "The Ten Best Science Books of 2026",
-      "url": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
-      "date": "2026-11-30",
-      "source": "Smithsonian Science"
     }
   ]
 }
